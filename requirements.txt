@@ -1,0 +1,2 @@
+langgraph>=1.2.25
+pillow>=12.3.0

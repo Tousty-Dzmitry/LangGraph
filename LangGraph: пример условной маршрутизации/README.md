@@ -31,15 +31,18 @@
 
 ## Установка
 
+Из корня репозитория:
+
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-pip install -U langgraph pillow
+pip install -r requirements.txt
 ```
 
 ## Запуск
 
 ```bash
+cd "LangGraph: пример условной маршрутизации"
 python main.py
 ```
 
@@ -60,7 +63,9 @@ python main.py
 
 ```
 .
-├── main.py      # определение графа, запуск и визуализация
-├── graph.png    # сгенерированная схема графа
-└── README.md
+├── requirements.txt                              # зависимости
+└── LangGraph: пример условной маршрутизации/
+    ├── main.py                                   # определение графа, запуск и визуализация
+    ├── graph.png                                 # сгенерированная схема графа
+    └── README.md
 ```
