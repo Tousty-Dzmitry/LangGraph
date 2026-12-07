@@ -8,4 +8,4 @@ __pycache__/
 *.py[cod]
 
 # Переменные окружения
-.env
+LangGraph_3/.env
