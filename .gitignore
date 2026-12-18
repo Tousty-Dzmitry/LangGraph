@@ -9,3 +9,5 @@ __pycache__/
 
 # Переменные окружения
 LangGraph_3/.env
+.env
+.venv/
